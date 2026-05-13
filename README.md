@@ -1,17 +1,18 @@
 <div align="center">
 
 ```
-██████╗ ███████╗███████╗██████╗  █████╗ ███╗   ██╗███████╗██╗  ██╗
-██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗████╗  ██║██╔════╝██║  ██║
-██║  ██║█████╗  █████╗  ██████╔╝███████║██╔██╗ ██║███████╗███████║
-██║  ██║██╔══╝  ██╔══╝  ██╔═══╝ ██╔══██║██║╚██╗██║╚════██║██╔══██║
-██████╔╝███████╗███████╗██║     ██║  ██║██║ ╚████║███████║██║  ██║
-╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝
+██████╗ ███████╗███████╗██████╗  █████╗ ███╗   ██╗███████╗██╗  ██╗    ████████╗██╗   ██╗ █████╗  ██████╗ ██╗
+██╔══██╗██╔════╝██╔════╝██╔══██╗██╔══██╗████╗  ██║██╔════╝██║  ██║       ██║   ╚██╗ ██╔╝██╔══██╗██╔════╝ ██║
+██║  ██║█████╗  █████╗  ██████╔╝███████║██╔██╗ ██║███████╗███████║       ██║    ╚████╔╝ ███████║██║  ███╗██║
+██║  ██║██╔══╝  ██╔══╝  ██╔═══╝ ██╔══██║██║╚██╗██║╚════██║██╔══██║       ██║     ╚██╔╝  ██╔══██║██║   ██║██║
+██████╔╝███████╗███████╗██║     ██║  ██║██║ ╚████║███████║██║  ██║       ██║      ██║   ██║  ██║╚██████╔╝██║
+╚═════╝ ╚══════╝╚══════╝╚═╝     ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝       ╚═╝      ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═╝
+
 ```
 
-### `Python Developer` • `AI Enthusiast` • `Full Stack Builder`
+### `Backend Developer` • `Full Stack Developer` • `Data Analyst` • `AI Enthusiast`
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+intelligent+systems+with+Python;AI+%2B+Automation+%2B+Full+Stack+Development;From+desktop+assistants+to+web+apps;Always+learning%2C+always+building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Backend+%26+Full+Stack+Developer;Data+Analyst+%7C+AI+Enthusiast;Building+intelligent+systems+with+Python;AI+%2B+Automation+%2B+Data+Engineering)](https://git.io/typing-svg)
 
 </div>
 
@@ -21,13 +22,13 @@
 
 ## About Me
 
-I'm a **Python Developer & AI Enthusiast** passionate about building intelligent systems, automation tools, and full-stack applications.
+I'm a **Full-Stack Developer & Data Analyst** passionate about building intelligent systems, automation tools, and data-driven applications.
 
-I enjoy working across the stack — from AI-powered desktop assistants and voice translators to dashboards and chat applications. My projects blend practical utility with creative problem-solving, leveraging Python libraries and AI integrations to build tools that make life easier.
+I enjoy working across the backend stack — from AI-powered desktop assistants and voice translators to dashboards, data pipelines, and chat applications. My projects blend practical utility with creative problem-solving, leveraging Python and AI integrations to build tools that make life easier.
 
-Currently exploring AI/ML integrations and building projects that connect people with smart, useful software.
+Currently exploring AI/ML integrations and backend data engineering to build smart, scalable software.
 
-**Goal:** Build real-world AI-powered products and grow as a full-stack AI developer.
+**Goal:** Build real-world AI-powered data products and grow as a backend + data-focused engineer.
 
 <br clear="right"/>
 
@@ -214,7 +215,8 @@ gantt
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Deepanshtyagi331-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deepanshtyagi331)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/deepanshtyagi331)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepansh-tyagi-03110927a)
+[![Portfolio](https://img.shields.io/badge/Portfolio-deepanshtyagi.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://deepanshtyagi.vercel.app)
 
 </div>
 
